@@ -1,3 +1,4 @@
 # gauravk1001.github.io
-Personal website
-Go [here](https://gauravk1001.github.io "Gaurav Kshirsagar | Software Engineer").
+Code repo for my [website](https://gauravk1001.github.io "Gaurav Kshirsagar | Software Engineer").
+
+Inspired by Ubuntu and made with help from Claude AI.
